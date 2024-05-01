@@ -11,6 +11,15 @@
 
 ## Escenario 2
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Seleccionar un post crado|
+|5| Editar el contenido del post |
+|6| Publicar el post |
+
 ## Escenario 3
 
 ## Escenario 4
