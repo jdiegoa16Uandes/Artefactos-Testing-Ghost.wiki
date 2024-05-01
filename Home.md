@@ -8,3 +8,4 @@
 | Galeano Cardenas | Jose Antonio | ja.galeanoc12@uniandes.edu.co|jagaleanoc12|
 
 * ### [Funcionalidades](https://github.com/jdiegoa16Uandes/Artefactos-Testing-Ghost/wiki/Funcionalidades)
+* ### [Escenarios](https://github.com/jdiegoa16Uandes/Artefactos-Testing-Ghost/wiki/Escenarios)
