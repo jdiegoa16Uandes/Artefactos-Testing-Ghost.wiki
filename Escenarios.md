@@ -1,5 +1,14 @@
 ## Escenario 1
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Hacer clic en "New Post"|
+|5| Diligenciar un titulo y contenido al post |
+|6| Publicar el post |
+
 ## Escenario 2
 
 ## Escenario 3
