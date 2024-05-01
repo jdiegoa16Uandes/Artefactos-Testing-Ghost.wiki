@@ -9,3 +9,7 @@
 
 * ### [Funcionalidades](https://github.com/jdiegoa16Uandes/Artefactos-Testing-Ghost/wiki/Funcionalidades)
 * ### [Escenarios](https://github.com/jdiegoa16Uandes/Artefactos-Testing-Ghost/wiki/Escenarios)
+* ### [Analisis Herramientas](https://github.com/jdiegoa16Uandes/Artefactos-Testing-Ghost/wiki/Analisis-herramientas)
+
+
+
