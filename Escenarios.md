@@ -6,8 +6,9 @@
 |2| Hacer login|
 |3| Ir a la seccion "post"|
 |4| Hacer clic en "New Post"|
-|5| Diligenciar un titulo y contenido al post |
-|6| Publicar el post |
+|5| Diligenciar un titulo |
+|6| Diligenciar un texto de contenido |
+|7| Publicar el post |
 
 ## Escenario 2
 
@@ -16,29 +17,136 @@
 |1| Ingresar a Ghost en administrador|
 |2| Hacer login|
 |3| Ir a la seccion "post"|
-|4| Seleccionar un post crado|
-|5| Editar el contenido del post |
-|6| Publicar el post |
+|4| Hacer clic en "New Post"|
+|5| Diligenciar un titulo |
+|6| Diligenciar un contenido de tipo lista y markdown |
+|7| Publicar el post |
 
 ## Escenario 3
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Hacer clic en "New Post"|
+|5| Diligenciar un titulo |
+|6| Diligenciar un contenido de tipo HTML |
+|7| Publicar el post |
+
 ## Escenario 4
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Hacer clic en "New Post"|
+|5| No diligenciar un titulo |
+|6| Diligenciar un contenido de texto|
+|7| Publicar el post |
 
 ## Escenario 5
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Hacer clic en "New Post"|
+|5| Diligenciar un titulo |
+|6| Diligenciar un contenido de texto|
+|7| Agregar una imagen en el contenido|
+|8| Publicar el post |
+
 ## Escenario 6
+
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Seleccionar un post existente|
+|5| Modificar un titulo |
+|6| Modificar un contenido de texto|
+|7| Publicar el post |
 
 ## Escenario 7
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Seleccionar un post existente|
+|5| Modificar un titulo |
+|6| Modificar un contenido de texto|
+|7| Agregar mas contenido de texto |
+|8| Publicar el post |
+
 ## Escenario 8
+
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Seleccionar un post existente|
+|5| Modificar un titulo |
+|6| Modificar un contenido de texto|
+|7| Modificar un contenido de tipo Markdown |
+|8| Publicar el post |
 
 ## Escenario 9
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Seleccionar un post existente|
+|5| Modificar un titulo |
+|6| Modificar un contenido de texto|
+|7| Modificar un contenido de tipo HTML |
+|8| Publicar el post |
+
 ## Escenario 10
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "post"|
+|4| Seleccionar un post existente|
+|5| No hacer Modificaciones |
+|7| Publicar el post |
+
 ## Escenario 11
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "Tags"|
+|4| Dar clic "New Tag"|
+|5| Diligenciar un nombre |
+|6| Diligenciar un slug |
+|7| Diligenciar una descripcion |
+|8| subir una imagen |
+|9| Dar clic en "save" |
 
 ## Escenario 12
+
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "Tags"|
+|4| Dar clic "New Tag"|
+|5| Diligenciar con el mismo nombre de un tag ya creado|
+|6| Diligenciar un slug |
+|7| Diligenciar una descripcion |
+|8| subir una imagen |
+|9| Dar clic en "save" |
+
 
 ## Escenario 13
 
