@@ -150,6 +150,15 @@
 
 ## Escenario 13
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "Tags"|
+|4| Dar clic "New Tag"|
+|5| Dejar todos los campos vacíos|
+|6| Dar clic en "Save" |
+
 ## Escenario 14
 
 ## Escenario 15
