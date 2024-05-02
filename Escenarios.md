@@ -175,6 +175,18 @@
 
 ## Escenario 15
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "Tags"|
+|4| Dar clic "New Tag"|
+|5| Diligenciar un nombre que inicie con # para crear un tag interno |
+|6| Diligenciar un slug |
+|7| Diligenciar una descripcion |
+|8| subir una imagen |
+|9| Dar clic en "save" |
+
 ## Escenario 16
 
 ## Escenario 17
