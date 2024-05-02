@@ -189,9 +189,41 @@
 
 ## Escenario 16
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "Members"|
+|4| Dar clic "New Member"|
+|5| Diligenciar un Name |
+|6| Diligenciar un Email |
+|7| Diligenciar una Note |
+|8| Dar clic en "save" |
+
 ## Escenario 17
 
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "Members"|
+|4| Dar clic "New Member"|
+|5| Diligenciar un Name |
+|6| Diligenciar un Email de un miembro ya existente|
+|7| Diligenciar una Note |
+|8| Dar clic en "save" |
+
 ## Escenario 18
+
+|Paso|Descripción|
+|----|----------|
+|1| Ingresar a Ghost en administrador|
+|2| Hacer login|
+|3| Ir a la seccion "Members"|
+|4| Dar clic "New Member"|
+|5| Dejar todos los campos vacíos |
+|6| Dar clic en "save" |
+
 
 ## Escenario 19
 
