@@ -73,8 +73,8 @@
 |3| Ir a la seccion "post"|
 |4| Seleccionar un post existente|
 |5| Modificar un titulo |
-|6| Modificar un contenido de texto|
-|7| Publicar el post |
+|6| Publicar el post|
+
 
 ## Escenario 7
 
@@ -84,10 +84,9 @@
 |2| Hacer login|
 |3| Ir a la seccion "post"|
 |4| Seleccionar un post existente|
-|5| Modificar un titulo |
-|6| Modificar un contenido de texto|
-|7| Agregar mas contenido de texto |
-|8| Publicar el post |
+|5| Modificar un contenido de texto |
+|6| Publicar el post|
+
 
 ## Escenario 8
 
@@ -97,10 +96,9 @@
 |2| Hacer login|
 |3| Ir a la seccion "post"|
 |4| Seleccionar un post existente|
-|5| Modificar un titulo |
-|6| Modificar un contenido de texto|
-|7| Modificar un contenido de tipo Markdown |
-|8| Publicar el post |
+|5| Modificar una imagen |
+|6| Publicar el post |
+
 
 ## Escenario 9
 
@@ -110,10 +108,8 @@
 |2| Hacer login|
 |3| Ir a la seccion "post"|
 |4| Seleccionar un post existente|
-|5| Modificar un titulo |
-|6| Modificar un contenido de texto|
-|7| Modificar un contenido de tipo HTML |
-|8| Publicar el post |
+|5| Seleccionar "Unpublish"|
+
 
 ## Escenario 10
 
@@ -123,8 +119,8 @@
 |2| Hacer login|
 |3| Ir a la seccion "post"|
 |4| Seleccionar un post existente|
-|5| No hacer Modificaciones |
-|7| Publicar el post |
+|5| Seleccionar el boton de opciones derecho|
+|7| Eliminar el post |
 
 ## Escenario 11
 |Paso|Descripción|
