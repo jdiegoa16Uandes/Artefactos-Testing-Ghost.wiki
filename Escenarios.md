@@ -1,14 +1,20 @@
-## Escenario 1
-
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "post"|
-|4| Hacer clic en "New Post"|
-|5| Diligenciar un titulo |
-|6| Diligenciar un texto de contenido |
-|7| Publicar el post |
+## EP1 - Crear y publicar post
+| Nombre del escenario | Crear y publicar post |
+|------|-------------|
+| Identificador de la prueba | EP1 |
+| Autor/Tester | Juan Aponte |
+| Funcionalidad | Creacion de post |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la seccion "post" |
+| | 4. Hacer clic en "New Post" |
+| | 5. Diligenciar un titulo |
+| | 6. Diligenciar un texto de contenido |
+| | 7. Publicar el post |
+| | 8. Ir a la sección "post" |
+| | 9. Verificar que el post este en el listado de post publicados |
 
 ## Escenario 2
 
