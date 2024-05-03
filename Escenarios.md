@@ -187,18 +187,24 @@
 |8| subir una imagen |
 |9| Dar clic en "save" |
 
-## Escenario 16
-
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "Members"|
-|4| Dar clic "New Member"|
-|5| Diligenciar un Name |
-|6| Diligenciar un Email |
-|7| Diligenciar una Note |
-|8| Dar clic en "save" |
+## EP16 - Crear un miembro con datos básicos validos
+| Nombre del escenario | Crear un miembro con datos básicos validos |
+|------|-------------|
+| Identificador de la prueba | EP16 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Agregar miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la sección "Members" |
+| | 4. Dar clic en "New Member" |
+| | 5. Diligenciar un "Name" valido |
+| | 6. Diligenciar un "Email" valido |
+| | 7. Diligenciar una "Note" valida |
+| | 8. Dar clic en "Save" |
+| | 9. Ir a la sección "Members" |
+| | 10. Verificar que el miembro este en el listado de miembros |
 
 ## Escenario 17
 
