@@ -190,47 +190,69 @@
 |9| Dar clic en "save" |
 
 ## EP16 - Crear un miembro con datos básicos validos
+
 | Nombre del escenario | Crear un miembro con datos básicos validos |
 |------|-------------|
 | Identificador de la prueba | EP16 |
 | Autor/Tester | Jose Galeano |
-| Funcionalidad | Agregar miembro |
+| Funcionalidad | Crear miembro |
 | Requerimiento | Funcional |
 | Tipo de escenario | Positivo |
-| Pasos | 1. Ingresar a Ghost en administrador |
-| | 2. Hacer login |
-| | 3. Ir a la sección "Members" |
-| | 4. Dar clic en "New Member" |
-| | 5. Diligenciar un "Name" valido |
-| | 6. Diligenciar un "Email" valido |
-| | 7. Diligenciar una "Note" valida |
-| | 8. Dar clic en "Save" |
-| | 9. Ir a la sección "Members" |
-| | 10. Verificar que el miembro este en el listado de miembros |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" valido |
+| | 7. Diligenciar un "Email" valido |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
 
-## Escenario 17
+## EP17 - Crear un miembro con correo electrónico duplicado
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "Members"|
-|4| Dar clic "New Member"|
-|5| Diligenciar un Name |
-|6| Diligenciar un Email de un miembro ya existente|
-|7| Diligenciar una Note |
-|8| Dar clic en "save" |
+| Nombre del escenario | Crear un miembro con correo electrónico duplicado |
+|------|-------------|
+| Identificador de la prueba | EP17 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Negativo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" valido |
+| | 7. Diligenciar un "Email" creado previamente |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Verificar que se haya mostrado el mensaje de correo electrónico duplicado _Member already exists_ |
 
-## Escenario 18
+## EP18 - Crear un miembro sin correo electrónico
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "Members"|
-|4| Dar clic "New Member"|
-|5| Dejar todos los campos vacíos |
-|6| Dar clic en "save" |
+| Nombre del escenario | Crear un miembro sin correo electrónico |
+|------|-------------|
+| Identificador de la prueba | EP18 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Negativo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" valido |
+| | 7. Dejar el "Email" vacio |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Verificar que se haya mostrado el mensaje de que el correo el obligatorio _Please enter an email_ |
 
 
 ## Escenario 19
