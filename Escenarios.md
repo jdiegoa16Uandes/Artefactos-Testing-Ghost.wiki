@@ -262,7 +262,50 @@
 | | 10. Dar clic en "Save" |
 | | 11. Verificar que se haya mostrado el mensaje de que el correo el obligatorio _Please enter an email_ |
 
+## EP19 - Crear una página con el titulo y contenido de manera correcta
 
-## Escenario 19
+| Nombre del escenario | Crear una página con el titulo y contenido de manera correcta |
+|------|-------------|
+| Identificador de la prueba | EP19 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear página |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo|
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Pages" |
+| | 5. Dar clic en "New page" |
+| | 6. Diligenciar un "Page title" valido |
+| | 7. Diligenciar el contenido "Begin writing your page..." |
+| | 8. Dar clic en "Publish" |
+| | 9. Ir a la página "Dashboard" |
+| | 10. Ir a la página "Pages" |
+| | 11. Verificar que la pagina este en el listado de paginas |
 
-## Escenario 20
+## EP20 - Eliminar una página
+
+| Nombre del escenario | Eliminar una página |
+|------|-------------|
+| Identificador de la prueba | EP20 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear página |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo|
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Pages" |
+| | 5. Dar clic en "New page" |
+| | 6. Diligenciar un "Page title" valido |
+| | 7. Diligenciar el contenido "Begin writing your page..." |
+| | 8. Dar clic en "Publish" |
+| | 9. Ir a la página "Dashboard" |
+| | 10. Ir a la página "Pages" |
+| | 11. Dar click en el nombre de la página para editar |
+| | 12. Abrir el menu de configuración de la página |
+| | 13. Dar click en el botón "Delete" |
+| | 14. Esperar el modal de confirmación y dar click en "Delete" |
+| | 15. Ir a la página "Dashboard" |
+| | 16. Ir a la página "Pages" |
+| | 17. Verificar que la pagina este en el listado de paginas |
