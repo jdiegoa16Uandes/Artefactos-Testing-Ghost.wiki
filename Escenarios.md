@@ -16,17 +16,25 @@
 | | 8. Ir a la sección "post" |
 | | 9. Verificar que el post este en el listado de post publicados |
 
-## Escenario 2
+## EP2 - Crear y publicar post con contenido markdown
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "post"|
-|4| Hacer clic en "New Post"|
-|5| Diligenciar un titulo |
-|6| Diligenciar un contenido de tipo lista y markdown |
-|7| Publicar el post |
+| Nombre del escenario | Crear y publicar post con contenido markdown |
+|------|-------------|
+| Identificador de la prueba | EP2 |
+| Autor/Tester | Juan Aponte |
+| Funcionalidad | Creacion de post |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la seccion "post" |
+| | 4. Hacer clic en "New Post" |
+| | 5. Diligenciar un titulo |
+| | 6. Diligenciar un contenido de tipo lista y markdown |
+| | 7. Publicar el post |
+| | 8. Ir a la sección "post" |
+| | 9. Verificar que el post tenga el tipo de contenido diligenciado |
+
 
 ## Escenario 3
 
