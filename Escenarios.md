@@ -55,16 +55,23 @@
 | | 9. Verificar que el post tenga el tipo de contenido diligenciado |
 
 
-## Escenario 4
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "post"|
-|4| Hacer clic en "New Post"|
-|5| No diligenciar un titulo |
-|6| Diligenciar un contenido de texto|
-|7| Publicar el post |
+## EP4 Crear y publicar post sin titulo
+| Nombre del escenario | Crear y publicar post sin titulo|
+|------|-------------|
+| Identificador de la prueba | EP2 |
+| Autor/Tester | Juan Aponte |
+| Funcionalidad | Creacion de post |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la seccion "post" |
+| | 4. Hacer clic en "New Post" |
+| | 5. No Diligenciar un titulo |
+| | 6. Diligenciar un contenido de tipo texto  |
+| | 7. Publicar el post |
+| | 8. Ir a la sección "post" |
+| | 9. Verificar que el post haya sido publicado |
 
 ## Escenario 5
 
