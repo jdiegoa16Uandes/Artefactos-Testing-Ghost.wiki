@@ -127,8 +127,11 @@
 |2| Hacer login|
 |3| Ir a la seccion "post"|
 |4| Seleccionar un post existente|
-|5| Modificar una imagen |
-|6| Publicar el post |
+|5| Modificar un titulo|
+|6| Hacer click en "Posts" para regresar a la pagina de Posts|
+|7| Esperar el modal de confirmación y dar click en "Leave"|
+|8| Verificar que el titulo sigue igual|
+
 
 
 ## Escenario 9
