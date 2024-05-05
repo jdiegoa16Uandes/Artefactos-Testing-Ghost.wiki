@@ -97,64 +97,107 @@
 
 ## Escenario 6
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "post"|
-|4| Seleccionar un post existente|
-|5| Modificar un titulo |
-|6| Publicar el post|
+
+| Nombre del escenario | Modificar titulo post existente|
+|------|-------------|
+| Identificador de la prueba | EP06 |
+| Autor/Tester | Rafael Negrete |
+| Funcionalidad | Editar post |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la seccion "post" |
+| | 4. Seleccionar un post existente|
+| | 5. Modificar un titulo |
+| | 6. Publicar el post|
+| | 7. Regresar a la pagina de post publicados |
+| | 8. Verificar que el post haya sido actualizado|
+
 
 
 ## Escenario 7
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "post"|
-|4| Seleccionar un post existente|
-|5| Modificar un contenido de texto |
-|6| Publicar el post|
+| Nombre del escenario | Modificar texto post existente|
+|------|-------------|
+| Identificador de la prueba | EP07 |
+| Autor/Tester | Rafael Negrete |
+| Funcionalidad | Editar post |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la sección "post" |
+| | 4. Seleccionar un post existente|
+| | 5. Modificar un texto |
+| | 6. Actualizar el post |
+| | 7. Verificar que el texto del post haya sido actualizado|
+
 
 
 ## Escenario 8
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "post"|
-|4| Seleccionar un post existente|
-|5| Modificar un titulo|
-|6| Hacer click en "Posts" para regresar a la pagina de Posts|
-|7| Esperar el modal de confirmación y dar click en "Leave"|
-|8| Verificar que el titulo sigue igual|
+
+| Nombre del escenario | Modificar titulo post existente y salir sin guardar cambios |
+|------|-------------|
+| Identificador de la prueba | EP08 |
+| Autor/Tester | Rafael Negrete |
+| Funcionalidad | Editar post |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la sección "post" |
+| | 4. Seleccionar un post existente|
+| | 5. Modificar un titulo|
+| | 6. Hacer click en "Posts" para regresar a la pagina de Posts|
+| | 7. Esperar la ventana de confirmación y dar click en "Leave"|
+| | 8. Verificar que el titulo sigue igual|
 
 
 
 ## Escenario 9
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "post"|
-|4| Seleccionar un post existente|
-|5| Seleccionar "Unpublish"|
+| Nombre del escenario | Hacer Unpublish |
+|------|-------------|
+| Identificador de la prueba | EP09 |
+| Autor/Tester | Rafael Negrete |
+| Funcionalidad | Editar post |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la sección "post" |
+| | 4. Seleccionar un post existente|
+| | 5. Modificar un titulo|
+| | 6. Actualizar el post|
+| | 7. Dar click en "Unpublish"|
+| | 8. Confirmar la opción de unpublish|
+| | 9. Validar que el post ya no aparece en published|
+
 
 
 ## Escenario 10
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "post"|
-|4| Seleccionar un post existente|
-|5| Seleccionar el boton de opciones derecho|
-|7| Eliminar el post |
+| Nombre del escenario | Eliminar un post|
+|------|-------------|
+| Identificador de la prueba | EP10 |
+| Autor/Tester | Rafael Negrete |
+| Funcionalidad | Editar post |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la sección "post" |
+| | 4. Seleccionar un post existente|
+| | 5. Modificar un titulo|
+| | 6. Actualizar el post|
+| | 7. Seleccionar el botón de opciones derecho|
+| | 8. Eliminar el post |
+| | 9. Confirmar el mensaje de confirmación de eliminación de Post|
+| | 10. Validar que el post ya no aparece en published|
+
+
 
 ## Escenario 11
 
