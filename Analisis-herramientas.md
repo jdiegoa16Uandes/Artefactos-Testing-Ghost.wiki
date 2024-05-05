@@ -18,3 +18,7 @@ Funcionalidad|Factor|Descripción|
 |No cuenta con una Herramienta de depuración |Negativa| No se evidencia en la documentación un depurador.
 |Pruebas en paralelo | Negativo| Los Escenarios no se van realizado de manera secuencial si existen n de ellos se abren n ventanas de navegador , las prueba fallan por temas time out y tiempos de espera por este problema , muchos steps no encuentran los elmentos requeridos y se debe coloar muchos timeouts.|
 |Script de prueba modelares|Negativo| Se intento realizar múltiples scripts .feature o scets pero solo lee el primero , esta situación aumenta el problema mencionado en el punto anterior de la multiplicidad de eventos en paralelo|
+| incompatibilidad|Negativo| presenta problema al momento de ejecutar en MAC ios por versiones de NPM|
+|versiones de paquetes decrepitos (decaded)|Negativo|Al momento de lanzar el comando npx kraken-node se lanzan varias alertas de paquetes legacy y decrepitos
+|Login|Negativa| Al igual que Cypress no guarda la sesion y es necesario para cada escenario volver realizar el login, dando problema de multiplicidad de intento de sesion y bloqueo de cuenta.
+
