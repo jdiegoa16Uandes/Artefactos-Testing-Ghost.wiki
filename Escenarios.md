@@ -95,7 +95,7 @@
 
 
 
-## Escenario 6
+## EP06 - Modificar titulo post existente
 
 
 | Nombre del escenario | Modificar titulo post existente|
@@ -116,7 +116,7 @@
 
 
 
-## Escenario 7
+## EP07 -  Modificar texto post existente
 
 | Nombre del escenario | Modificar texto post existente|
 |------|-------------|
@@ -135,7 +135,7 @@
 
 
 
-## Escenario 8
+## EP08 - Modificar titulo post existente y salir sin guardar cambios
 
 
 | Nombre del escenario | Modificar titulo post existente y salir sin guardar cambios |
@@ -156,7 +156,7 @@
 
 
 
-## Escenario 9
+## EP09 - Hacer Unpublish 
 
 | Nombre del escenario | Hacer Unpublish |
 |------|-------------|
@@ -177,7 +177,7 @@
 
 
 
-## Escenario 10
+## EP10 - Eliminar un post
 
 | Nombre del escenario | Eliminar un post|
 |------|-------------|
