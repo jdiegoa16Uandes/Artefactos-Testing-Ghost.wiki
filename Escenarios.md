@@ -157,71 +157,104 @@
 |7| Eliminar el post |
 
 ## Escenario 11
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "Tags"|
-|4| Dar clic "New Tag"|
-|5| Diligenciar un nombre |
-|6| Diligenciar un slug |
-|7| Diligenciar una descripcion |
-|8| subir una imagen |
-|9| Dar clic en "save" |
+
+| Nombre del escenario | Crear un tag|
+|------|-------------|
+| Identificador de la prueba | EP11 |
+| Autor/Tester | Miguel Moreno  |
+| Funcionalidad | Creacion de un tag |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la seccion "Tags" |
+| | 4. Hacer clic en "New Tag" |
+| | 5. Agrega el nombre del tag |
+| | 6. Agrega el color |
+| | 7. Agrega la descripcion |
+| | 7. crear el tag |
+| | 8. regresar al tags |
+| | 9. Verificar que el tag fue creado |
 
 ## Escenario 12
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "Tags"|
-|4| Dar clic "New Tag"|
-|5| Diligenciar con el mismo nombre de un tag ya creado|
-|6| Diligenciar un slug |
-|7| Diligenciar una descripcion |
-|8| subir una imagen |
-|9| Dar clic en "save" |
+| Nombre del escenario | Editar un tag|
+|------|-------------|
+| Identificador de la prueba | EP12 |
+| Autor/Tester | Miguel Moreno |
+| Funcionalidad | Editar de un tag |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la seccion "Tags" |
+| | 4. Selecionar el tag |
+| | 5. Editar el nombre del tag |
+| | 6. Editar el color |
+| | 7. Editar la descripcion |
+| | 7. Guardar el tag |
+| | 8. regresar al tags |
+| | 9. Verificar que el tag fue editado |
+
 
 
 ## Escenario 13
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "Tags"|
-|4| Dar clic "New Tag"|
-|5| Dejar todos los campos vacíos|
-|6| Dar clic en "Save" |
+
+| Nombre del escenario | Crear un tag vacio |
+|------|-------------|
+| Identificador de la prueba | EP13 |
+| Autor/Tester | Miguel Moreno |
+| Funcionalidad | validar la creacion en vacio |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la seccion "Tags" |
+| | 4. Guardar el tag |
+| | 6. Verificar mensaje de error por vacio |
+
 
 ## Escenario 14
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "Tags"|
-|4| Dar clic "New Tag"|
-|5| Diligenciar un nombre|
-|6| Diligenciar con el mismo slug de un tag ya creado|
-|7| Diligenciar una descripcion |
-|8| subir una imagen |
-|9| Dar clic en "save" |
+| Nombre del escenario | Elminar un Tag |
+|------|-------------|
+| Identificador de la prueba | EP14 |
+| Autor/Tester | Miguel Moreno |
+| Funcionalidad | validar la creacion en vacio |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la seccion "Tags" |
+| | 4. Ver en la lista de Tag |
+| | 5. selecionar el Tag|
+| | 6. Selecionar el Boton eliminar|
+| | 7. selecionar confirmar eliminar|
+| | 8. regresar a tags|
+| | 9. verificar que ya no aparezca en lista|
 
 ## Escenario 15
 
-|Paso|Descripción|
-|----|----------|
-|1| Ingresar a Ghost en administrador|
-|2| Hacer login|
-|3| Ir a la seccion "Tags"|
-|4| Dar clic "New Tag"|
-|5| Diligenciar un nombre que inicie con # para crear un tag interno |
-|6| Diligenciar un slug |
-|7| Diligenciar una descripcion |
-|8| subir una imagen |
-|9| Dar clic en "save" |
+| Nombre del escenario | Crear un tag interno|
+|------|-------------|
+| Identificador de la prueba | EP11 |
+| Autor/Tester | Miguel Moreno  |
+| Funcionalidad | Creacion de un tag interno |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ingresar a Ghost en administrador |
+| | 2. Hacer login |
+| | 3. Ir a la seccion "Tags" |
+| | 4. Ir a la seccion "Tags Internos" |
+| | 5. Hacer clic en "New Tag" |
+| | 6. Agrega el nombre del tag |
+| | 7. Agrega el color |
+| | 8. Agrega la descripcion |
+| | 9. crear el tag |
+| | 10. regresar a tags |
+| | 11. Ir a la seccion "Tags Internos" |
+| | 12. Verificar que el tag fue creado |
 
 ## EP16 - Crear un miembro con datos básicos validos
 
