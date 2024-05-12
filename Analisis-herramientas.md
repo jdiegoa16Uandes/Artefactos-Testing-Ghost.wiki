@@ -32,9 +32,10 @@ Funcionalidad|Factor|Descripción|
 
 
 
-## Backstop
+## Backstop js
 
 Funcionalidad|Factor|Descripción|
 |-----|----|----|
-|Documentación|Negativa|La pagina presentan muchas información y en la web hay bastantes alternativas para la solucion de errores.
-
+|Documentación|Negativa| La información es algo  confusa con el manejo de la herramienta ya que mencionan que  puede ser integrada con otros framework pero no hay ejercicio claro.
+|instalación dependencias |Negativa| requiere mayores pasos para su instalación y en algunas veces versiones de windows la instalación de esas dependencias puede fallar.
+|Presentación de resultados |Negativa |al momento de generar el reporte indico que todas comparaciones fallaron, algo logico dado las versiones de ghost 3 a 5 son bastante diferentes visualmente|
