@@ -26,22 +26,15 @@ Funcionalidad|Factor|Descripción|
 
 Funcionalidad|Factor|Descripción|
 |-----|----|----|
-|Documentacion|Positiva|La pagina presentan muchas información y en la web hay bastantes alternativas para la solucion de errores.
-|Aplicación de lanzamiento de pruebas |Positiva| la intefaz grafica de lanzamiento de pruebas es muy intuitiva y permite probar el script deseado.
-|Tiempo de ejecucion | Postiva| los escenarios se van realizando de manera secuencial evitando
-|identificación de elementos en el DOM| Negativo| al momento de identificar elementos sobre el DOM de javascript es propenso a no poder identificar elementos requeridos y dejandolos en undefined|
-|Saltos inesperado en el Debug|Negativo| alguno escenarios It son omitidos y no se puede realizar la traza de los elemento capturados y que se desean procesar|
-| Login|Negativo| Cada escenario debe realizar el proceso de login , ocurrió que la que Ghost trans muchos intentos de ingreso loqueaba el ingreso, el login debería realizado una sola vez en escenario y partir de los siguientes mantener la sesión abierta.|
+|Documentación|Positiva| la documentación encontrada en linea es facil de encontrar y entender.
+|implementación en proyecto |Positiva| es facil de añadir a un proyecto con pocos pasos se incluye en el npm.
+| modificar y presentar resultado |positivo| permite cambiar las características de html y css para la presentación del reporte. |
+
 
 
 ## Backstop
 
 Funcionalidad|Factor|Descripción|
 |-----|----|----|
-|Documentacion|Positiva|La pagina presentan muchas información y en la web hay bastantes alternativas para la solucion de errores.
-|Aplicación de lanzamiento de pruebas |Positiva| la intefaz grafica de lanzamiento de pruebas es muy intuitiva y permite probar el script deseado.
-|Tiempo de ejecucion | Postiva| los escenarios se van realizando de manera secuencial evitando
-|identificación de elementos en el DOM| Negativo| al momento de identificar elementos sobre el DOM de javascript es propenso a no poder identificar elementos requeridos y dejandolos en undefined|
-|Saltos inesperado en el Debug|Negativo| alguno escenarios It son omitidos y no se puede realizar la traza de los elemento capturados y que se desean procesar|
-| Login|Negativo| Cada escenario debe realizar el proceso de login , ocurrió que la que Ghost trans muchos intentos de ingreso loqueaba el ingreso, el login debería realizado una sola vez en escenario y partir de los siguientes mantener la sesión abierta.|
+|Documentación|Negativa|La pagina presentan muchas información y en la web hay bastantes alternativas para la solucion de errores.
 
