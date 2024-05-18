@@ -455,3 +455,187 @@
 | | 11. Ir a la página "Dashboard" |
 | | 12. Ir a la página "Members" |
 | | 13. Verificar que el miembro este en el listado de miembros |
+
+## EP23 - Crear un miembro con el correo con mas de 200 caracteres
+
+| Nombre del escenario | Crear un miembro con el correo con mas de 200 caracteres |
+|------|-------------|
+| Identificador de la prueba | EP23 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" valido |
+| | 7. Diligenciar un "Email" con mas de 200 caracteres |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
+
+## EP24 - Crear un miembro con el correo con el nombre de usuario con 1 carácter
+
+| Nombre del escenario | Crear un miembro con el correo con el nombre de usuario con 1 carácter |
+|------|-------------|
+| Identificador de la prueba | EP24 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" valido |
+| | 7. Diligenciar un "Email" con 1 carácter en el nombre de usuario (Ej: a@hotmail.com) |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
+
+## EP25 - Crear un miembro con el correo conformado por caracteres especiales
+
+| Nombre del escenario | Crear un miembro con el correo conformado por caracteres especiales |
+|------|-------------|
+| Identificador de la prueba | EP25 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" valido |
+| | 7. Diligenciar un "Email" con caracteres especiales en el nombre de usuario (Ej: $%·#@hotmail.com) |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
+
+## EP26 - Crear un miembro con el nombre conformado con caracteres especiales
+
+| Nombre del escenario | Crear un miembro con el nombre conformado con caracteres especiales |
+|------|-------------|
+| Identificador de la prueba | EP26 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" conformado por caracteres especiales |
+| | 7. Diligenciar un "Email" valido |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
+
+## EP27 - Crear un miembro con el nombre conformado por números
+
+| Nombre del escenario | Crear un miembro con el nombre conformado por números |
+|------|-------------|
+| Identificador de la prueba | EP27 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" conformado por números |
+| | 7. Diligenciar un "Email" valido |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
+
+## EP28 - Crear un miembro con el nombre con mas de 200 caracteres
+
+| Nombre del escenario | Crear un miembro con el nombre con mas de 200 caracteres |
+|------|-------------|
+| Identificador de la prueba | EP28 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" conformado por mas de 200 caracteres |
+| | 7. Diligenciar un "Email" valido |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
+
+## EP29 - Crear un miembro con el nombre con 1 carácter
+
+| Nombre del escenario | Crear un miembro con el nombre con 1 carácter |
+|------|-------------|
+| Identificador de la prueba | EP29 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" conformado por 1 carácter |
+| | 7. Diligenciar un "Email" valido |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
+
+## EP30 - Crear un miembro con el nombre con código HTML
+
+| Nombre del escenario | Crear un miembro con el nombre con código HTML |
+|------|-------------|
+| Identificador de la prueba | EP30 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" conformado en formato HTML (Ej: <tag_name />, <tag_name></tag_name>) |
+| | 7. Diligenciar un "Email" valido |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
