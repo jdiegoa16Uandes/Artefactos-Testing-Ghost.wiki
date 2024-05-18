@@ -432,3 +432,26 @@
 | | 9. Diligenciar un "Note" valido |
 | | 10. Dar clic en "Save" |
 | | 11. Verificar que se haya mostrado el mensaje de que el correo el obligatorio _Invalid Email_ |
+
+## EP22 - Crear un miembro con el nombre conformado con espacios
+
+| Nombre del escenario | Crear un miembro con el nombre conformado con espacios |
+|------|-------------|
+| Identificador de la prueba | EP22 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Negativo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" con solo espacios |
+| | 7. Diligenciar un "Email" valido |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" valido |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
