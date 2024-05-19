@@ -23,8 +23,8 @@ Por medio de esta estrategia los datos son generados con faker durante cada esce
 - *Kraken:* Se hace uso de la integración nativa que Kraken tiene con faker, en donde en la instrucción dada en `.feature` en formato Gherkins se pasa un tipo de variable a utilizar (Ejemplo: `$string_1`) y en el archivo `Kraken\features\web\step_definitions\step.js` se asocia dicha variable con faker por medio de `{kraken-string}`. Asi, cada escenario de pruebas es ejecutado con valores aleatorios que no se pueden compartir entre pruebas.
 
 
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-POR QUITAR ----->
+
+# POR QUITAR ----->
 
 
 ### pool de datos a-priori 
