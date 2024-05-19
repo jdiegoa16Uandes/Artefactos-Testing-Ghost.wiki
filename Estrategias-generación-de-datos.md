@@ -45,31 +45,3 @@ Siguiendo con los escenarios 16 y 17, en Kraken, se debió hacer uso de la estra
 Si bien el caso de Kraken se pudo acomodar para que el _EP17_ creara un usuario y luego volver a intentar crear el mismo usuario, nos pareció que esto implicaría duplicar el _EP16_ haciendo que cambios en las pruebas de _EP16_ se tuvieran que volver hacer en _EP17_.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-# POR QUITAR ----->
-
-
-### pool de datos a-priori 
-
-los creamos desde antes con mockaroo para cypress
-datos manuales para kraken en el properties.json
-
-
-### pool de datos (pseudo) aleatorio dinámico --> 
-con la API que generamos en mockaroo, 
-se genera un dato en la api y se consume (cypress y kraken)
-
-### escenario aleatorio (online) --> 
-con faker (kraken y cypress)
