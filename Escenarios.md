@@ -639,3 +639,26 @@
 | | 11. Ir a la página "Dashboard" |
 | | 12. Ir a la página "Members" |
 | | 13. Verificar que el miembro este en el listado de miembros |
+
+## EP31 - Crear un miembro con una nota de 1 carácter
+
+| Nombre del escenario | Crear un miembro con el nombre con código HTML |
+|------|-------------|
+| Identificador de la prueba | EP30 |
+| Autor/Tester | Jose Galeano |
+| Funcionalidad | Crear miembro |
+| Requerimiento | Funcional |
+| Tipo de escenario | Positivo |
+| Pasos | 1. Ir a la página de administración de Ghost |
+| | 2. Hacer login con el correo electrónico y contraseña del administrador |
+| | 3. Ir a la página "Dashboard" |
+| | 4. Ir a la página "Members" |
+| | 5. Dar clic en "New Member" |
+| | 6. Diligenciar un "Name" valido |
+| | 7. Diligenciar un "Email" valido |
+| | 8. Diligenciar un "Label" valido |
+| | 9. Diligenciar un "Note" de 1 solo carácter |
+| | 10. Dar clic en "Save" |
+| | 11. Ir a la página "Dashboard" |
+| | 12. Ir a la página "Members" |
+| | 13. Verificar que el miembro este en el listado de miembros |
