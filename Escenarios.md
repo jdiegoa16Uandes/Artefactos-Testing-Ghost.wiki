@@ -475,7 +475,7 @@
 | | 8. Diligenciar un "Label" valido |
 | | 9. Diligenciar un "Note" valido |
 | | 10. Dar clic en "Save" |
-| | 11. Revisar que le |
+| | 11. Revisar que aparezca una alerta bajo el campo del correo que diga _Email cannot be longer than 191 characters_ |
 
 ## EP24 - Crear un miembro con el correo con el nombre de usuario con 1 carácter
 
@@ -588,9 +588,7 @@
 | | 8. Diligenciar un "Label" valido |
 | | 9. Diligenciar un "Note" valido |
 | | 10. Dar clic en "Save" |
-| | 11. Ir a la página "Dashboard" |
-| | 12. Ir a la página "Members" |
-| | 13. Verificar que el miembro este en el listado de miembros |
+| | 11. Revisar que aparezca una alerta bajo el campo del nombre que diga _Name cannot be longer than 191 characters_ |
 
 ## EP29 - Crear un miembro con el nombre con 1 carácter
 
@@ -680,6 +678,4 @@
 | | 8. Diligenciar un "Label" valido |
 | | 9. Diligenciar un "Note" que contenga mas de 600 caracteres |
 | | 10. Dar clic en "Save" |
-| | 11. Ir a la página "Dashboard" |
-| | 12. Ir a la página "Members" |
-| | 13. Verificar que el miembro este en el listado de miembros |
+| | 11. Revisar que aparezca una alerta bajo el campo de la nota diga _Note is too long_ |
