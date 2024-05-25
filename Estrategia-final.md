@@ -3,10 +3,10 @@
 - No se cuenta con pruebas unitarias o de integracion, por lo cual solo se cubre los niveles de sistema y aceptacion.
 - No se cuenta con equipos de computo para ejecucion de pruebas automatizadas 100% disponible (24 horas) en nube u on-premise.
 
-## costos adicionales
+## Costos adicionales
 - Si se requiere profundiad en la ejecucion de pruebas, se debe contratar mas capacidad de computo.
 
-## ventajas
+## Ventajas
 - Se propuso abarcar todas las funcionalidades principales del aplicativo, con el fin de garantizar mayor cobertura de pruebas.
 - Una vez construido el suite de pruebas se propone aplicarlas en distintos navegadores y en distintos dispositivos.
 
