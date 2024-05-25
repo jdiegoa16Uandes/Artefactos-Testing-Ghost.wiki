@@ -39,3 +39,4 @@ Funcionalidad|Factor|Descripción|
 | Instalación dependencias | Negativo | Requiere mayores pasos para su instalación y en algunas veces versiones de windows la instalación de esas dependencias puede fallar. |
 | Presentación de resultados | Negativo | Al momento de generar el reporte indico que todas comparaciones fallaron, algo lógico dado las versiones de ghost 3 a 5 son bastante diferentes visualmente. |
 | Comparación | Positivo | Permite comparar dos imágenes directamente indicando la ruta de ambas imagenes. |
+
